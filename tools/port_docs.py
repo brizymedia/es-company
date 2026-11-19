@@ -44,6 +44,9 @@ COMMON = [
     ('전남광주통합특별시 광양시 광양읍 강변동길 1', '충청북도 청주시 흥덕구 옥산면 오산가좌로 110-13, 1동 1층'),
     ('1533-7295', '010-2084-0102'),
     ('gilcaro@naver.com', 'esgroup0102@naver.com'),
+    # 견적서·계약서의 「받는 곳」·예비 메일을 이 회사 대표 메일로 (2026-11-19 형님 지시 — 전에는 큰길브리지 메일이었다)
+    ("const 견적_수신_이메일 = 'gilauto325@gmail.com';", "const 견적_수신_이메일 = 'esgroup0102@naver.com';"),
+    ("const 회사_수신_이메일 = 'gilauto325@gmail.com';", "const 회사_수신_이메일 = 'esgroup0102@naver.com';"),
     ("'KB국민은행 788101-01-397776 '", repr(ES_BANK)),
     ("bank:'KB국민은행 788101-01-397776 '", 'bank:' + repr(ES_BANK)),
     ("'KG-'", "'ES-'"),
