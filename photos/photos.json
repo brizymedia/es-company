@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T11:55:10.649Z",
+ "updated": "2026-12-14T11:56:51.459Z",
  "categories": [
   {
    "slug": "school",
@@ -11,7 +11,7 @@
    "slug": "sport",
    "name": "체육대회 · 동문회",
    "desc": "",
-   "count": 1
+   "count": 0
   },
   {
    "slug": "fest",
@@ -39,17 +39,6 @@
   }
  ],
  "photos": [
-  {
-   "path": "photos/sport/20261211-wcjg-007.jpg",
-   "cat": "sport",
-   "event": "2026 청주 ○○고 졸업 50주년 동창회 (행사 총괄 · 음향)",
-   "date": "2026-12-11",
-   "place": "청주 ○○고등학교 체육관 (실내)",
-   "caption": "2026 청주 ○○고 졸업 50주년 동창회 (행사 총괄 · 음향)",
-   "desc": "청주 ○○고등학교 졸업 50주년 동창회. 학교 체육관을 연회장으로 꾸민 행사를 총괄하고 음향 시스템을 설치 · 운영했습니다. 출장뷔페와 라운드테이블 · 의자 약 120석은 협력업체와 연계해 준비했습니다.",
-   "thumb": "photos/_cover/20261211-wcjg-sq.jpg",
-   "cover": "photos/_cover/20261211-wcjg-wide.jpg"
-  },
   {
    "path": "photos/school/20261025-yurw-001.jpg",
    "cat": "school",
